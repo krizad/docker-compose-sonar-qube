@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** It has been merged into `krizad/docker-compose-pack`. Please use the new repository for updates and issues.
+
 # SonarQube Docker Setup
 
 [![Docker](https://img.shields.io/badge/Docker-20.10+-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
